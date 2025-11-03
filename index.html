@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Golden Spoon Diner - Anytown, USA</title>
+    <meta name="description" content="The Golden Spoon Diner offers an unforgettable dining experience with signature plates, from classic burgers to decadent desserts. Book your table today!">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.goldenspoondiner.com/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.goldenspoondiner.com/">
+    <meta property="og:title" content="The Golden Spoon Diner - Anytown, USA">
+    <meta property="og:description" content="Unforgettable dining with signature plates, from classic burgers to decadent desserts.">
+    <meta property="og:image" content="https://www.goldenspoondiner.com/heroimage.jpeg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.goldenspoondiner.com/">
+    <meta property="twitter:title" content="The Golden Spoon Diner - Anytown, USA">
+    <meta property="twitter:description" content="Unforgettable dining with signature plates, from classic burgers to decadent desserts.">
+    <meta property="twitter:image" content="https://www.goldenspoondiner.com/heroimage.jpeg">
+
+    <link rel="stylesheet" href="index.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "The Golden Spoon Diner",
+      "image": "https://www.goldenspoondiner.com/heroimage.jpeg",
+      "url": "https://www.goldenspoondiner.com/",
+      "telephone": "555-123-4567",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Main St",
+        "addressLocality": "Anytown",
+        "addressCountry": "USA"
+      },
+      "servesCuisine": "American Diner",
+      "priceRange": "$$",
+       "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "17:00",
+          "closes": "22:00"
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo-link" aria-label="The Golden Spoon Diner Home">
+            <i id="logo" class="fa-solid fa-burger" aria-hidden="true"></i>
+        </a>
+        
+        <button class="menu-toggle" aria-label="Toggle Navigation">
+           <i class="fa-solid fa-bars menu-icon-open"></i>
+            <i class="fa-solid fa-xmark menu-icon-close hidden"></i>
+
+        </button>
+
+        <ul class="navbar-items">
+            <li><a href="#">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+    
+    <header class="hero">
+        <section class="hero-content-wrapper">
+            <div class="hero-content">
+                <h1>The Golden Spoon Diner</h1>
+                <p class="subtitle">Where every meal is an unforgettable experience.</p>
+                <div class="hero-actions">
+                    <a href="#menu" class="cta-button primary-cta">View Menu</a>
+                    <a href="#reservations" class="cta-button secondary-cta">Book a Table</a>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <!-- MENU SECTION -->
+        <section id="menu" class="dishes-section">
+            <h2 class="section-title">Our Signature Plates</h2>
+            <div class="dish-cards-container">
+
+                <div class="dish-card">
+                    <img src="hamburger-card.avif" alt="The Golden Hamburger" class="dish-img" loading="lazy">
+                    <div class="card-content">
+                        <h3>The Golden Burger</h3>
+                        <p>Our famous triple-patty smash burger with aged cheddar, house-smoked bacon, and truffle aioli.</p>
+                        <p class="dish-price">$18.99</p>
+                    </div>
+                </div>
+
+                <div class="dish-card">
+                    <img src="spicyseafoodpasta.avif" alt="Spicy Seafood Pasta" class="dish-img" loading="lazy">
+                <div class="card-content">
+                    <h3>Spicy Seafood Pasta</h3>
+                    <p>Linguine tossed with fresh mussels, clams, and shrimp in a vibrant, spicy marinara sauce.</p>
+                    <p class="dish-price">$24.50</p>
+                </div>
+                </div>
+
+                <div class="dish-card">
+                    <img src="dessert.avif" alt="A slice of decadent chocolate lava cake" class="dish-img" loading="lazy">
+                    <div class="card-content">
+                        <h3>Decadent Lava Cake</h3>
+                        <p>Warm, gooey dark chocolate cake with a molten center, served with vanilla bean ice cream.</p>
+                        <p class="dish-price">$9.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="dishes-cta">
+                <a href="#menu" class="cta-button primary-cta">See Full Menu</a>
+            </div>
+        </section>
+        <!--ABOUT SECTION-->
+        <section id="about" class="about-us-section">
+            <h2 class="section-title">Our Story, Our Passion</h2>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>The Golden Spoon Philosphy</h3>
+                    <p>
+                        <strong>The Golden Spoon Diner</strong> was founded in 1985 by Chef Maria Rossi with a simple idea: to bring authentic, high-quality diner classics to the city, served with a modern twist and genuine warmth. For over three decades, we've remained committed to sourcing local, seasonal ingredients, ensuring every dish from our famous Golden Burger to our Decadent Lava Cake is made with love and precision.
+                    </p>
+                    <p>
+                       Our mission is to be more than just a diner; we aim to be a comforting neighborhood staple—a place where families celebrate, friends connect, and strangers become regulars. We believe great food and great company are the heart of a happy life. 
+                    </p>
+                    <a href="#contact" class="cta-button primary-cta about-cta" >Meet Our Chef</a>
+                </div>
+
+                <div class="about-image-container">
+                    <img src="ourchef.jpeg" alt="Chef Andrew Blunt in the kitchen" class="about-img" loading="lazy">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Reservation Section -->
+        <section class="reservations-section" id="reservations">
+            <h2 class="section-title">Book Your Table</h2>
+            <p class="section-subtitle">Reserve a spot for an unforgettable dining experience.</p>
+
+            <form class="reservation-form">
+                
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="res-date">Date:</label>
+                        <input type="date" id="res-date" name="res-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-time">Time:</label>
+                        <input type="time" id="res-time" name="res-time" min="17:00" max="22:00" required>
+                    </div>
+                </div>
+
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="res-guests">Number of Guests:</label>
+                        <input type="number" id="res-guests" name="res-guests" min="1" max="10" placeholder="Max 10" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-name">Full Name:</label>
+                        <input type="text" id="res-name" name="res-name" placeholder="John Doe" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-email">Email:</label>
+                    <input type="email" id="res-email" name="res-email" placeholder="example@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-notes">Special Requests / Notes (Optional):</label>
+                    <textarea id="res-notes" name="res-notes" rows="3" placeholder="Allergies, seating preference, etc."></textarea>
+                </div>
+
+                <button type="submit" class="cta-button primary-cta submit-btn">Confirm Reservation</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="contact" class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#reservations">Reservations</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-column footer-contact">
+                <h3>Contact Us</h3>
+                <p>📞 (555) 123-4567</p>
+                <p>📧 info@goldenspoon.com</p>
+                <p>📍 123 Main St, Anytown, USA</p>
+                <p class="hours">Open Daily: 5 PM - 10 PM</p>
+            </div>
+            <div class="footer-column footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+                <p class="copyright">&copy; 2025 The Golden Spoon Diner.</p>
+                <p>All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
